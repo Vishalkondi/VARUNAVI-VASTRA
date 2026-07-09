@@ -1,0 +1,17 @@
+{
+  "node": {
+    "60e1fe9da229e8ad2f0a025e5fc25b93bf2dafeaf8": {
+      "workers": {
+        "app/admin/(dashboard)/orders/page": {
+          "moduleId": 34336,
+          "async": false,
+          "exportedName": "updateOrderStatus",
+          "filename": "src/lib/actions/orders.ts"
+        }
+      },
+      "exportedName": "updateOrderStatus",
+      "filename": "src/lib/actions/orders.ts"
+    }
+  },
+  "edge": {}
+}

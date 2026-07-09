@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/varunavi-vastra/varunavi-vastra/src/app/loading.tsx"],"sourcesContent":["export default function Loading() {\n  return (\n    <div className=\"min-h-[60vh] flex items-center justify-center\">\n      <div className=\"flex flex-col items-center gap-4\">\n        <div className=\"w-10 h-10 border-2 border-[var(--color-gold)] border-t-transparent rounded-full animate-spin\" />\n        <p className=\"text-xs tracking-[0.3em] uppercase text-black/40\">Loading</p>\n      </div>\n    </div>\n  );\n}\n"],"names":["Loading","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QAAIC,WAAU;kBACb,cAAA,8OAAC;YAAIA,WAAU;;8BACb,8OAAC;oBAAIA,WAAU;;;;;;8BACf,8OAAC;oBAAEA,WAAU;8BAAmD;;;;;;;;;;;;;;;;;AAIxE"}}]
+}

@@ -1,0 +1,17 @@
+{
+  "node": {
+    "6056af716403de5491d2cf90055508d8941d2b967f": {
+      "workers": {
+        "app/admin/(dashboard)/enquiries/page": {
+          "moduleId": 29871,
+          "async": false,
+          "exportedName": "updateEnquiryStatus",
+          "filename": "src/lib/actions/enquiry-status.ts"
+        }
+      },
+      "exportedName": "updateEnquiryStatus",
+      "filename": "src/lib/actions/enquiry-status.ts"
+    }
+  },
+  "edge": {}
+}

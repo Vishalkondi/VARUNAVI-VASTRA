@@ -1,0 +1,17 @@
+{
+  "node": {
+    "4021827269b8416e3355514ff88dedd2e00933ff66": {
+      "workers": {
+        "app/admin/(dashboard)/reviews/page": {
+          "moduleId": 1254,
+          "async": false,
+          "exportedName": "deleteReviewAction",
+          "filename": "src/lib/actions/review-moderation.ts"
+        }
+      },
+      "exportedName": "deleteReviewAction",
+      "filename": "src/lib/actions/review-moderation.ts"
+    }
+  },
+  "edge": {}
+}

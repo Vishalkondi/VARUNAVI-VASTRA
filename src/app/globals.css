@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  /* Varunavi Vastra brand tokens */
+  --color-ink: #241014;         /* near-black wine, primary text */
+  --color-ivory: #FBF3E7;       /* warm ivory background */
+  --color-maroon: #6B0F1A;      /* deep maroon - primary CTA */
+  --color-maroon-dark: #4A0A12; /* hover state */
+  --color-gold: #B8862E;        /* antique gold accent */
+  --color-gold-light: #E4C77E;  /* light gold, for dark bg */
+  --color-bottle: #1F3B2C;      /* deep bottle green, secondary sections */
+  --color-cream-card: #FFFDF9;
+  /* --font-display and --font-body are supplied by next/font in layout.tsx */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+/* Signature: zari-border motif divider, evoking a saree pallu border */
+.zari-divider {
+  height: 14px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-gold) 0px,
+    var(--color-gold) 2px,
+    transparent 2px,
+    transparent 16px
+  );
+  background-size: 16px 100%;
+  position: relative;
+  opacity: 0.75;
+}
+
+.zari-divider::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at center, var(--color-gold) 1.5px, transparent 1.6px);
+  background-size: 16px 14px;
+  background-position: 8px 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    animation: reveal-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(184, 134, 46, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(184, 134, 46, 0);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2.8s ease-in-out infinite;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-gold-light);
+  color: var(--color-ink);
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

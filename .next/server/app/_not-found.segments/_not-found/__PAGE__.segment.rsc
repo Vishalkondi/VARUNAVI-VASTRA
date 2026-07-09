@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/3qv-xvpk0-79-.js","/_next/static/chunks/3io8lhmxa_dzk.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/0ucx6092url46.js"],""]
+3:I[97367,["/_next/static/chunks/3qv-xvpk0-79-.js","/_next/static/chunks/3io8lhmxa_dzk.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/0ucx6092url46.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-[60vh] flex flex-col items-center justify-center text-center px-5","children":[["$","p",null,{"className":"font-display text-6xl text-[var(--color-gold)] mb-4","children":"404"}],["$","h1",null,{"className":"font-display text-3xl mb-3","children":"This drape has come undone"}],["$","p",null,{"className":"text-black/60 mb-8 max-w-sm","children":"The page you're looking for doesn't exist, or may have moved."}],["$","$L2",null,{"href":"/products","className":"bg-[var(--color-maroon)] text-white px-7 py-3 text-sm tracking-widest uppercase hover:bg-[var(--color-maroon-dark)]","children":"Browse the Collection"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"XZjUMNZSI4dac4k857LsP"}
+5:null

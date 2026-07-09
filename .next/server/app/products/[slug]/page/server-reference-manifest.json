@@ -1,0 +1,17 @@
+{
+  "node": {
+    "783e65612bd2fa82df7a3bfb7bdc13082b147cdd97": {
+      "workers": {
+        "app/products/[slug]/page": {
+          "moduleId": 97705,
+          "async": false,
+          "exportedName": "submitReview",
+          "filename": "src/lib/actions/reviews.ts"
+        }
+      },
+      "exportedName": "submitReview",
+      "filename": "src/lib/actions/reviews.ts"
+    }
+  },
+  "edge": {}
+}

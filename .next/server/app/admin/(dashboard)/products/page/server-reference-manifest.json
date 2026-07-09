@@ -1,0 +1,17 @@
+{
+  "node": {
+    "404b6bf84d83c8e8958c9a254c488340a2edf78f22": {
+      "workers": {
+        "app/admin/(dashboard)/products/page": {
+          "moduleId": 19328,
+          "async": false,
+          "exportedName": "deleteProduct",
+          "filename": "src/lib/actions/products.ts"
+        }
+      },
+      "exportedName": "deleteProduct",
+      "filename": "src/lib/actions/products.ts"
+    }
+  },
+  "edge": {}
+}

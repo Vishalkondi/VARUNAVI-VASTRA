@@ -1,0 +1,71 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/(dashboard)/enquiries/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/(dashboard)/orders/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/(dashboard)/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/(dashboard)/products/[id]/edit/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/(dashboard)/products/new/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/(dashboard)/products/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/(dashboard)/reviews/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/admin/login/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/cart/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/checkout/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/enquiry/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/order-confirmation/[id]/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/products/[slug]/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ],
+    "[project]/src/app/products/page": [
+      "static/media/cc014fcb166cf364-s.p.2cu9iw-l3ih8o.woff2",
+      "static/media/81cef6a21128489e-s.p.2csanl8cs02r-.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

@@ -1,0 +1,17 @@
+{
+  "node": {
+    "6008b802b62c4129e5f97e7d3630f5a80b812972c9": {
+      "workers": {
+        "app/enquiry/page": {
+          "moduleId": 37459,
+          "async": false,
+          "exportedName": "submitEnquiry",
+          "filename": "src/lib/actions/enquiries.ts"
+        }
+      },
+      "exportedName": "submitEnquiry",
+      "filename": "src/lib/actions/enquiries.ts"
+    }
+  },
+  "edge": {}
+}
